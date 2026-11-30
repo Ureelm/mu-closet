@@ -1,0 +1,8 @@
+# Never commit personal data
+*.json
+!manifest.webmanifest
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
